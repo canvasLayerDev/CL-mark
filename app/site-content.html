@@ -1,0 +1,806 @@
+<header class="top">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="wrap top__row">
+    <a class="brand" href="#top" aria-label="Canvas Layer home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="2" y="10" width="16" height="16" rx="4" fill="#C9D6FB"/>
+        <rect x="6" y="6" width="16" height="16" rx="4" fill="#7E9AF2"/>
+        <rect x="10" y="2" width="16" height="16" rx="4" fill="#1F4BE0"/>
+      </svg>
+      Canvas Layer
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#product">What it does</a>
+      <a href="#setup">Going live</a>
+      <a href="#channels">Channels</a>
+      <a href="#industries">Industries</a>
+      <a href="#rules">Our rules</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn--primary btn--s top__cta" href="#early-access" data-wa><span class="lg">Request early access</span><span class="sm">Early access</span></a>
+    <button class="menu" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <span class="chip chip--ea">Pre-release. Now taking early-access requests.</span>
+        <h1>Your customers get answers. You keep the final say.</h1>
+        <p class="lede">Canvas Layer puts an AI assistant on your WhatsApp and website chat. It answers from facts you have approved, qualifies leads and proposes bookings. Nothing is booked or promised until the right person confirms.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#early-access" data-wa>Request early access on WhatsApp</a>
+          <a class="btn btn--ghost" href="#product">See what it does</a>
+        </div>
+        <p class="hero__note">Built for owners and managers of small and mid-sized businesses. No code and no flowcharts.</p>
+      </div>
+
+      <div class="hero__visual">
+        <div class="layers" aria-hidden="true"><i></i><i></i></div>
+        <div class="stage" id="stage">
+          <div class="chat">
+            <div class="chat__head">
+              <span class="avatar" aria-hidden="true">C</span>
+              <div class="chat__who"><strong>Example skin clinic</strong><span>Dax, AI assistant</span></div>
+              <span class="chip chip--plain">WhatsApp</span>
+            </div>
+            <ol class="chat__log" id="chatLog" aria-live="polite" aria-label="Example conversation">
+              <li class="msg msg--them">Hi, what is the fee for a skin consultation? And can I come on Friday evening?<time>9:47 pm</time></li>
+              <li class="msg msg--dax"><b>Dax</b>A skin consultation is ₹800. Friday has a 6:30 pm slot with Dr. Mehta. Shall I request it for you?<time>9:47 pm</time></li>
+              <li class="msg msg--them">Yes please. My name is Ananya.<time>9:48 pm</time></li>
+              <li class="msg msg--dax"><b>Dax</b>Thanks, Ananya. I have sent the request to the clinic. You will get a confirmation here once the front desk approves it.<time>9:48 pm</time></li>
+            </ol>
+          </div>
+
+          <div class="approval" id="approval" data-state="pending">
+            <div class="approval__top">
+              <span class="chip chip--soon" id="approvalChip">Approval needed</span>
+              <span class="approval__view">Front desk view</span>
+            </div>
+            <h3>Book appointment</h3>
+            <dl class="facts">
+              <div><dt>Customer</dt><dd>Ananya</dd></div>
+              <div><dt>Service</dt><dd>Skin consultation, ₹800</dd></div>
+              <div><dt>When</dt><dd>Friday, 6:30 pm</dd></div>
+              <div><dt>With</dt><dd>Dr. Mehta</dd></div>
+            </dl>
+            <div class="approval__actions" id="approvalActions">
+              <button class="btn btn--primary btn--s" type="button" id="approveBtn">Approve booking</button>
+              <button class="btn btn--ghost btn--s" type="button" id="declineBtn">Decline</button>
+            </div>
+            <p class="approval__note" id="approvalNote">Runs only if these details stay exactly the same.</p>
+            <button class="linkbtn" type="button" id="resetBtn" hidden>Reset example</button>
+          </div>
+          <div class="toast" id="leadToast"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Lead recorded<small>Ananya, skin consultation</small></span></div>
+          <p class="stage__cap">Example conversation. Press Approve or Decline to see what the customer gets.<button class="linkbtn" type="button" id="replayBtn">Replay</button></p>
+        </div>
+      </div>
+    </div>
+
+    <ul class="proof">
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong>Answers only from approved facts</strong>If it does not know, it says so or hands over.</span>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong>A person confirms every action</strong>The AI proposes. Your team decides.</span>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong>Official WhatsApp Business Platform</strong>No unofficial or QR-code connections.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section section--wash" aria-labelledby="problem-h">
+  <div class="ticker" aria-label="Examples of messages customers send">
+    <div class="ticker__track">
+      <ul class="ticker__set">
+        <li>What are your timings on Sunday?</li>
+        <li>Is the 2BHK in Baner still available?</li>
+        <li>Where is my order?</li>
+        <li>Kal 5 baje appointment mil sakta hai?</li>
+        <li>Do you have a room for 12 December?</li>
+        <li>What is the fee for the weekend batch?</li>
+        <li>Do you deliver to Sharjah?</li>
+        <li>Can I come on Friday evening?</li>
+        <li>What is your return policy?</li>
+      </ul>
+      <ul class="ticker__set" aria-hidden="true">
+        <li>What are your timings on Sunday?</li>
+        <li>Is the 2BHK in Baner still available?</li>
+        <li>Where is my order?</li>
+        <li>Kal 5 baje appointment mil sakta hai?</li>
+        <li>Do you have a room for 12 December?</li>
+        <li>What is the fee for the weekend batch?</li>
+        <li>Do you deliver to Sharjah?</li>
+        <li>Can I come on Friday evening?</li>
+        <li>What is your return policy?</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="problem-h">Where customer chats go wrong today</h2>
+      <p class="lede">Messages like these arrive all day and all night.</p>
+    </div>
+    <ul class="trio">
+      <li>
+        <div class="mini" aria-hidden="true">
+          <span class="b">Is the flat still available?<small>10:52 pm</small></span>
+          <span class="chip chip--stop">No reply for 9 hours</span>
+        </div>
+        <h3 class="h3">Slow replies lose leads</h3>
+        <p>Businesses lose leads because replies are slow, and most of all after hours.</p>
+      </li>
+      <li>
+        <div class="mini mini--stack" aria-hidden="true">
+          <span class="b">What are your timings?</span>
+          <span class="b">What are your timings?</span>
+          <span class="b">What are your timings?</span>
+        </div>
+        <h3 class="h3">The same questions, all day</h3>
+        <p>Staff spend their day repeating the same prices, timings and policies.</p>
+      </li>
+      <li>
+        <div class="mini" aria-hidden="true">
+          <span class="b">Yes, we are open on Sunday.</span>
+          <span class="chip chip--stop">Wrong. Closed on Sundays.</span>
+        </div>
+        <h3 class="h3">Bots that script or guess</h3>
+        <p>Scripted chatbots frustrate customers. Raw AI tools guess, and can state wrong facts about your business.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="section" id="product" aria-labelledby="product-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="product-h">What Canvas Layer does in a working day</h2>
+      <p class="lede">Every feature on this page carries one of two labels, so you always know where it stands. The labels reflect our November 2026 review.</p>
+      <p class="key"><span><span class="chip chip--ea">Early access</span> Working in our testing.</span> <span><span class="chip chip--soon">Coming soon</span> Not built or not verified yet.</span></p>
+    </div>
+
+    <div class="showtabs" id="featTabs" role="tablist" aria-label="What it does" data-tabs hidden>
+      <button type="button" role="tab" id="ft-answers" aria-controls="fp-answers" aria-selected="true"><strong>Answers from approved facts</strong><span>Replies only from knowledge you approved.</span></button>
+      <button type="button" role="tab" id="ft-approve" aria-controls="fp-approve" aria-selected="false"><strong>A person confirms every action</strong><span>It proposes. Your team approves.</span></button>
+      <button type="button" role="tab" id="ft-inbox" aria-controls="fp-inbox" aria-selected="false"><strong>Staff inbox</strong><span>Your team steps in with the full history.</span></button>
+      <button type="button" role="tab" id="ft-owner" aria-controls="fp-owner" aria-selected="false"><strong>Owner view</strong><span>Leads, alerts, bookings and usage.</span></button>
+    </div>
+
+    <div class="showpanes">
+      <div class="tabpanel" role="tabpanel" id="fp-answers" aria-labelledby="ft-answers">
+        <div class="split">
+          <div class="split__copy">
+            <span class="chip chip--ea">Early access</span>
+            <h3 class="h3big">Answers from your approved facts, and nothing else</h3>
+            <p>The assistant replies from knowledge you have approved. When a question is not covered, it says so or hands the chat to your team. It never invents a price, a timing or a policy.</p>
+            <ul class="ticks">
+              <li>Handles several requests in one message, such as a price question and a booking request together.</li>
+              <li>Understands English, Hindi and Hinglish.</li>
+              <li>Writes every reply in your business's tone.</li>
+              <li>Reuses good answers for repeat questions, so the same question gets the same answer.</li>
+              <li>Blocks replies that mention competitors or make promises you did not approve.</li>
+            </ul>
+          </div>
+          <div class="split__visual">
+            <div class="panel">
+              <div class="chat">
+                <ol class="chat__log chat__log--flat" aria-label="Example of a question the assistant cannot answer">
+                  <li class="msg msg--them">Do you do laser hair removal? How much is it?<time>11:20 am</time></li>
+                  <li class="msg msg--dax"><b>Dax</b>I do not have confirmed details on that yet, so I will not guess. I have passed your question to the clinic team and they will reply here.<time>11:20 am</time></li>
+                  <li class="sysline">Handed to staff</li>
+                </ol>
+              </div>
+              <p class="panel__cap">Example. A question outside approved knowledge goes to a person.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="fp-approve" aria-labelledby="ft-approve">
+        <div class="split">
+          <div class="split__copy">
+            <span class="chip chip--ea">Early access</span>
+            <h3 class="h3big">It proposes. A person confirms.</h3>
+            <p>When the assistant wants to do something real, such as booking a slot, it creates an approval card that shows exactly what it will do. The action runs only after a person approves it, and only once.</p>
+            <ul class="ticks">
+              <li>If a detail changes after approval, such as the date or the attendee, it stops and asks for a fresh approval.</li>
+              <li>Covers bookings, discounts, rewards, payments and any message that commits your business to something.</li>
+              <li>Reads dates and times from the chat and proposes a slot for your team to confirm.</li>
+              <li class="is-soon">Booking straight into your calendar <span class="chip chip--soon">Coming soon</span></li>
+            </ul>
+          </div>
+          <div class="split__visual">
+            <div class="panel">
+              <div class="pair">
+                <div class="acard">
+                  <div class="acard__top"><strong>Book appointment</strong><span class="chip chip--ok">Approved, ran once</span></div>
+                  <p>Ananya, skin consultation, Friday 6:30 pm</p>
+                </div>
+                <div class="acard">
+                  <div class="acard__top"><strong>Book appointment</strong><span class="chip chip--stop">Stopped</span></div>
+                  <p>Ananya, skin consultation, <s>Friday 6:30 pm</s> Saturday 11:00 am</p>
+                  <p><strong>The time changed after approval.</strong> A fresh approval is needed before anything runs.</p>
+                </div>
+              </div>
+              <p class="panel__cap">Example. The approved action and the action about to run must match exactly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="fp-inbox" aria-labelledby="ft-inbox">
+        <div class="split">
+          <div class="split__copy">
+            <span class="chip chip--ea">Early access</span>
+            <h3 class="h3big">Your team steps in from one inbox</h3>
+            <p>When a customer asks for a person, complains or sounds unhappy, the assistant pauses and the chat appears in a WhatsApp-style staff inbox with the full history.</p>
+            <ul class="ticks">
+              <li>Staff reply from the dashboard with the whole conversation in front of them.</li>
+              <li>A staff answer becomes a new knowledge entry. It waits as pending until the owner approves it.</li>
+              <li class="is-soon">Routing by staff level, so a chat goes to one level at a time and is never broadcast to everyone <span class="chip chip--soon">Coming soon</span></li>
+            </ul>
+          </div>
+          <div class="split__visual">
+            <div class="panel">
+              <div class="ui">
+                <div class="ui__bar"><strong>Staff inbox</strong><span>1 escalated</span></div>
+                <div class="inbox">
+                  <ul class="inbox__list">
+                    <li aria-current="true"><strong>Farah</strong><span>Escalated. AI paused.</span></li>
+                    <li><strong>Meera</strong><span>AI answering</span></li>
+                    <li><strong>Rohan</strong><span>AI answering</span></li>
+                  </ul>
+                  <div class="inbox__thread">
+                    <p class="msg msg--them">Do you deliver to Sharjah?</p>
+                    <p class="sysline">AI paused. Priya is replying.</p>
+                    <p class="msg msg--staff"><b>Priya, staff</b>Yes, we deliver to Sharjah on Tuesdays and Fridays.</p>
+                  </div>
+                </div>
+                <div class="learn"><span class="chip chip--soon">Pending</span>Saved as a knowledge entry for the owner to approve.</div>
+              </div>
+              <p class="panel__cap">Illustration of the staff inbox, not a screenshot.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="fp-owner" aria-labelledby="ft-owner">
+        <div class="split">
+          <div class="split__copy">
+            <span class="chip chip--ea">Early access</span>
+            <h3 class="h3big">The owner sees everything</h3>
+            <p>Conversations, leads, bookings and usage sit in one dashboard, with priority alerts for the chats that need attention first.</p>
+            <ul class="ticks">
+              <li>Alert cards flag a hot lead or an unhappy customer, each with a severity and an expiry.</li>
+              <li>Every lead is recorded with its details and conversation history.</li>
+              <li>Ask questions about your own business data. Early access supports a few Google sources.</li>
+              <li class="is-soon">More connected sources <span class="chip chip--soon">Coming soon</span></li>
+            </ul>
+          </div>
+          <div class="split__visual">
+            <div class="panel">
+              <div class="alerts">
+                <div class="alert alert--high">
+                  <div class="alert__top"><strong>Hot lead</strong><span class="chip chip--stop">High</span></div>
+                  <p>Asked for a site visit this weekend and shared a budget.</p>
+                  <small>Expires in 2 hours</small>
+                </div>
+                <div class="alert alert--med">
+                  <div class="alert__top"><strong>Unhappy customer</strong><span class="chip chip--soon">Medium</span></div>
+                  <p>Second message about a late delivery.</p>
+                  <small>Expires today</small>
+                </div>
+                <div class="alert">
+                  <div class="alert__top"><strong>Bookings to confirm</strong><span class="chip chip--ea">2 waiting</span></div>
+                  <p>Approval cards waiting for the front desk.</p>
+                </div>
+              </div>
+              <p class="panel__cap">Illustration of priority alerts, not a screenshot.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="also" aria-label="More in early access">
+      <li>
+        <h3>Follow-ups written for one person</h3>
+        <p>A lead who stops replying gets a short, personalised message written from that lead's own conversation. Replies are tracked. No generic blasts.</p>
+      </li>
+      <li>
+        <h3>Voice notes in, text out</h3>
+        <p>Customers can speak instead of typing. Voice notes in English, Hindi and Hinglish are transcribed and answered in text.</p>
+      </li>
+      <li>
+        <h3>Live details from your own system</h3>
+        <p>Connect your system and the assistant can look up live details such as stock or order status.</p>
+      </li>
+      <li>
+        <h3>Review requests</h3>
+        <p>Satisfied customers are invited to leave a review.</p>
+      </li>
+      <li>
+        <h3>Email notifications</h3>
+        <p>Alerts and confirmations arrive by email as well.</p>
+      </li>
+      <li>
+        <h3>Usage you can see</h3>
+        <p>Plans include conversation credits, and your dashboard shows conversations, leads, bookings and credit usage.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- SETUP -->
+<section class="section section--wash" id="setup" aria-labelledby="setup-h">
+  <div class="wrap">
+    <div class="split">
+      <div class="split__copy">
+        <h2 class="h2" id="setup-h">Go live in four steps, with no code and no flowcharts</h2>
+        <p>You never draw a workflow. You share what your business knows, check what the assistant learned, and switch it on.</p>
+        <ol class="steps">
+          <li><div><h3>Share your business</h3><p>Give it your website and documents: prices, FAQs, policies.</p></div></li>
+          <li><div><h3>It learns, then asks</h3><p>It pulls out the facts and lists what it is unsure about as questions for you.</p></div></li>
+          <li><div><h3>You verify</h3><p>Approve or correct each fact in your dashboard. Only approved knowledge is used in answers.</p></div></li>
+          <li><div><h3>Go live</h3><p>Connect your channels and the assistant starts answering.</p></div></li>
+        </ol>
+        <p>After that, it handles conversations and brings in your team only when a conversation needs them.</p>
+      </div>
+      <div class="split__visual">
+        <div class="panel panel--paper">
+          <div class="ui">
+            <div class="ui__bar"><strong>Knowledge review</strong><span id="kCount" aria-live="polite">3 approved, 1 pending, 1 question</span></div>
+            <ul class="rows">
+              <li><p>Skin consultation fee is ₹800</p><span class="chip chip--ok">Approved</span></li>
+              <li><p>Open Monday to Saturday, 9 am to 8 pm</p><span class="chip chip--ok">Approved</span></li>
+              <li><p>Parking is available behind the building</p><span class="chip chip--ok">Approved</span></li>
+              <li id="kRowPending"><p>Free cancellation up to 24 hours before<small id="kPendingNote">Pending. Not used in answers yet.</small></p><span class="kact"><button type="button" class="mini-btn" id="kApprove">Approve</button></span></li>
+              <li id="kRowQuestion"><p><span id="kQuestionText">Your website mentions home visits. Do you still offer them?</span><small id="kQuestionNote">A question for you</small></p><span class="kact"><button type="button" class="mini-btn" data-answer="yes">Yes</button><button type="button" class="mini-btn mini-btn--ghost" data-answer="no">No</button></span></li>
+            </ul>
+          </div>
+          <p class="panel__cap">Illustration of step 3, not a screenshot. The buttons work.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHANNELS -->
+<section class="section" id="channels" aria-labelledby="channels-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="channels-h">One assistant on the channels your customers already use</h2>
+      <p class="lede">Set it up once. Every channel runs on the same AI core, so it behaves the same everywhere. A channel only changes how messages arrive and leave.</p>
+    </div>
+    <div class="hub">
+      <ul class="hub__col hub__col--in" aria-label="Where messages come in">
+        <li class="node node--main"><strong>WhatsApp</strong><span>Official WhatsApp Business Platform only. No unofficial or QR-code connections.</span></li>
+        <li class="node node--main"><strong>Website chat</strong><span>A chat bubble you embed on your own site.</span></li>
+        <li class="node node--also"><strong>Telegram</strong><span>Connect a Telegram bot as another channel.</span></li>
+        <li class="node node--also"><strong>Voice notes</strong><span>Speech is transcribed and answered in text.</span></li>
+      </ul>
+      <div class="core">
+        <svg width="44" height="44" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2" y="10" width="16" height="16" rx="4" fill="#23409A"/>
+          <rect x="6" y="6" width="16" height="16" rx="4" fill="#3A63EE"/>
+          <rect x="10" y="2" width="16" height="16" rx="4" fill="#8FB0FF"/>
+        </svg>
+        <h3>One assistant, set up once</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your approved knowledge</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your tone and your rules</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>A person's approval before any action</li>
+        </ul>
+      </div>
+      <ul class="hub__col hub__col--out" aria-label="What comes out">
+        <li class="node"><strong>Reply to the customer</strong><span>On the same channel they wrote on.</span></li>
+        <li class="node"><strong>Staff inbox</strong><span>When a conversation needs a person.</span></li>
+        <li class="node"><strong>Owner dashboard</strong><span>Leads, alerts, bookings and usage.</span></li>
+      </ul>
+    </div>
+    <p class="key hubkey">
+      <span><span class="chip chip--ea">Early access</span>WhatsApp, website chat, Telegram and voice notes.</span>
+      <span><span class="chip chip--soon">Coming soon</span>Spoken replies and phone calls.</span>
+    </p>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="section section--wash" id="industries" aria-labelledby="industries-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="industries-h">One product for any business that talks to customers on chat</h2>
+      <p class="lede">What changes from one business to the next is your knowledge and your settings. Nobody writes custom code for your industry. Pick a business to see an example.</p>
+    </div>
+
+    <div class="tabs" id="indTabs" role="tablist" aria-label="Type of business" data-tabs hidden>
+      <button type="button" role="tab" id="tab-clinic" aria-controls="panel-clinic" aria-selected="true">Clinics and healthcare</button>
+      <button type="button" role="tab" id="tab-estate" aria-controls="panel-estate" aria-selected="false">Real estate</button>
+      <button type="button" role="tab" id="tab-stay" aria-controls="panel-stay" aria-selected="false">Hospitality</button>
+      <button type="button" role="tab" id="tab-shop" aria-controls="panel-shop" aria-selected="false">Retail and e-commerce</button>
+      <button type="button" role="tab" id="tab-b2b" aria-controls="panel-b2b" aria-selected="false">Professional and B2B</button>
+      <button type="button" role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="false">Education and coaching</button>
+    </div>
+
+    <div class="tabpanels">
+      <div class="tabpanel" role="tabpanel" id="panel-clinic" aria-labelledby="tab-clinic">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Clinics and healthcare</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Timings, fees, services, appointment booking and urgent cases.</dd></div>
+              <div><dt>You set up</dt><dd>Services and fees, doctor availability, which questions must go to staff, and emergency escalation.</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a clinic">
+                <li class="msg msg--them">I need to see a doctor today. It is urgent.</li>
+                <li class="msg msg--dax"><b>Dax</b>I have marked this as urgent and alerted the clinic team. They will reply to you here.</li>
+                <li class="sysline">Escalated to staff</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-estate" aria-labelledby="tab-estate">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Real estate</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Property enquiries, budget and location, and site visits.</dd></div>
+              <div><dt>You set up</dt><dd>Your listings source, qualification questions and visit slots.</dd></div>
+              <div class="soonrow"><dt><span class="chip chip--soon">Coming soon</span></dt><dd>Agent levels</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a property agency">
+                <li class="msg msg--them">Looking for a 2BHK in Baner under 90 lakh. Can I visit this weekend?</li>
+                <li class="msg msg--dax"><b>Dax</b>Noted: 2BHK, Baner, budget up to ₹90 lakh. I can request a site visit for Saturday at 11 am. Shall I send it to the team to confirm?</li>
+                <li class="sysline sysline--ok">Lead recorded with budget and location</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-stay" aria-labelledby="tab-stay">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Hospitality</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Availability, amenities and booking requests, often from guests in other time zones.</dd></div>
+              <div><dt>You set up</dt><dd>Rooms or tables, policies, your booking contact, and languages.</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a hotel">
+                <li class="msg msg--them">Is breakfast included? I would like a sea-view room from 12 to 14 December. I am writing from London.</li>
+                <li class="msg msg--dax"><b>Dax</b>Breakfast is included and check-in is from 2 pm. I have sent your request for a sea-view room, 12 to 14 December, to the reservations desk to confirm.</li>
+                <li class="sysline">Booking request waiting for approval</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-shop" aria-labelledby="tab-shop">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Retail and e-commerce</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Product questions, stock and order status.</dd></div>
+              <div><dt>You set up</dt><dd>Your product data source, order lookup, and return policy.</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a shop">
+                <li class="msg msg--them">Where is my order 4821?</li>
+                <li class="msg msg--dax"><b>Dax</b>Order 4821 was shipped yesterday and is out for delivery today.</li>
+                <li class="sysline sysline--note">Looked up in the shop's order system</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-b2b" aria-labelledby="tab-b2b">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Professional and B2B services</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Service enquiries, qualification, and booking a demo or consultation.</dd></div>
+              <div><dt>You set up</dt><dd>Services and qualifying questions.</dd></div>
+              <div class="soonrow"><dt><span class="chip chip--soon">Coming soon</span></dt><dd>Sales team levels</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a services firm">
+                <li class="msg msg--them">We are a 20-person firm and need help with payroll. Can we talk this week?</li>
+                <li class="msg msg--dax"><b>Dax</b>Happy to set that up. Two quick questions so the right person calls you: how many people are on payroll, and which software do you use today?</li>
+                <li class="sysline sysline--note">Qualifying the lead</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-edu" aria-labelledby="tab-edu">
+        <div class="indp">
+          <div class="indp__copy">
+            <h3 class="h3">Education and coaching</h3>
+            <dl>
+              <div><dt>Customers ask about</dt><dd>Course details, fees, batch timings and enrolment.</dd></div>
+              <div><dt>You set up</dt><dd>Courses and fees.</dd></div>
+              <div class="soonrow"><dt><span class="chip chip--soon">Coming soon</span></dt><dd>Counsellor levels</dd></div>
+            </dl>
+          </div>
+          <div class="panel">
+            <div class="chat">
+              <ol class="chat__log chat__log--flat" aria-label="Example conversation for a coaching centre">
+                <li class="msg msg--them">What is the fee for the weekend spoken English batch, and when does it start?</li>
+                <li class="msg msg--dax"><b>Dax</b>The weekend batch is ₹12,000. The next one starts on 6 December, Saturdays and Sundays, 10 am to 1 pm. Would you like a counsellor to help you enrol?</li>
+                <li class="sysline sysline--ok">Answered from approved course details</li>
+              </ol>
+            </div>
+            <p class="panel__cap">Example conversation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="adapt" aria-label="What you set up for your business">
+      <li><strong>Knowledge</strong>Your own approved facts.</li>
+      <li><strong>Features</strong>Which ones are on, such as booking or live lookups.</li>
+      <li><strong>Connections</strong>Your own data sources.</li>
+      <li><strong>Escalation and alerts</strong>Who handles what, and what counts as urgent.</li>
+      <li><strong>Tone and language</strong>How replies should sound.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="section" id="rules" aria-labelledby="rules-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="rules-h">The rules every feature follows</h2>
+      <p class="lede">These apply to everything we build and every change we make.</p>
+    </div>
+    <ul class="rules">
+      <li>
+        <h3>Facts come only from approved knowledge</h3>
+        <p>If the assistant does not know, it says so or escalates. It never invents prices, timings or policies.</p>
+      </li>
+      <li>
+        <h3>No action without confirmation</h3>
+        <p>The AI proposes and a person confirms. That covers bookings, discounts, rewards, payments and any message that commits your business.</p>
+      </li>
+      <li>
+        <h3>Your data stays separate</h3>
+        <p>One business's data is never visible to another. Keys and tokens for the tools you connect are encrypted before they are stored.</p>
+      </li>
+      <li>
+        <h3>Official channels, same behaviour on each</h3>
+        <p>WhatsApp runs through the official WhatsApp Business Platform, with no unofficial or QR-code connections. WhatsApp, website chat and Telegram share one AI core.</p>
+      </li>
+      <li>
+        <h3>Manipulation is screened out</h3>
+        <p>Incoming messages are checked for attempts to trick the AI before it reads them.</p>
+      </li>
+      <li>
+        <h3>Everything is recorded and measured</h3>
+        <p>Approvals, payments and costs are kept as records that are added to and never rewritten. Usage is checked before every request against your credits and a fair-use cap.</p>
+      </li>
+    </ul>
+
+    <figure class="founder" id="founderBlock" hidden>
+      <span class="avatar avatar--l" id="founderInitial" aria-hidden="true"></span>
+      <div>
+        <blockquote id="founderLine"></blockquote>
+        <figcaption><strong id="founderName"></strong><span id="founderRole"></span></figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section section--after" id="coming-soon" aria-labelledby="road-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" id="road-h">Still being built</h2>
+      <p class="lede">These are designed or in testing, and are not available yet. We will not call a feature ready until it is.</p>
+    </div>
+    <ul class="road">
+      <li>
+        <h3>Escalation by staff level</h3>
+        <p>An escalated chat goes to one staff level at a time, in the order you set. It is never broadcast to all staff.</p>
+        <span class="chip chip--soon">Coming soon</span>
+      </li>
+      <li>
+        <h3>Direct calendar booking</h3>
+        <p>Today the assistant proposes a slot and your team confirms it. Writing the booking into your calendar is still being verified.</p>
+        <span class="chip chip--soon">Coming soon</span>
+      </li>
+      <li>
+        <h3>Spoken replies and phone calls</h3>
+        <p>Today a voice note is answered in text.</p>
+        <span class="chip chip--soon">Coming soon</span>
+      </li>
+      <li>
+        <h3>Memory across visits and channels</h3>
+        <p>Today history and lead details stay attached to the customer. Remembering them across sessions and channels comes next.</p>
+        <span class="chip chip--soon">Coming soon</span>
+      </li>
+      <li>
+        <h3>More connectors</h3>
+        <p>A few Google connectors work end to end. The rest are not ready.</p>
+        <span class="chip chip--soon">Coming soon</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--wash" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="faqgrid">
+    <div class="head">
+      <h2 class="h2" id="faq-h">Questions</h2>
+      <p class="lede">Something else you want to know? Ask us on WhatsApp.</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Is Canvas Layer available now?</summary>
+        <p>Canvas Layer is pre-release. We are taking early-access requests first. Message us on WhatsApp and we will tell you what works today and what is still coming.</p>
+      </details>
+      <details>
+        <summary>Do I need a developer to set it up?</summary>
+        <p>No. You share your website and documents, approve the facts, and connect your channels. There is no code to write and no flowchart to draw.</p>
+      </details>
+      <details>
+        <summary>What happens when the assistant does not know an answer?</summary>
+        <p>It says so or passes the chat to your team. It answers only from knowledge you have approved.</p>
+      </details>
+      <details>
+        <summary>Can it book an appointment by itself?</summary>
+        <p>No, and that is by design. It proposes the booking and a person confirms it. If a detail changes after approval, it asks again.</p>
+      </details>
+      <details>
+        <summary>Which channels does it work on?</summary>
+        <p>WhatsApp, through the official WhatsApp Business Platform, and a chat widget on your website. Telegram is also supported. Customers can send voice notes, which are answered in text.</p>
+      </details>
+      <details>
+        <summary>Which languages does it understand?</summary>
+        <p>English, Hindi and Hinglish, for typed messages and for voice notes.</p>
+      </details>
+      <details>
+        <summary>How is it priced?</summary>
+        <p>Plans include conversation credits, and your dashboard shows your usage. We share plan details when you request early access.</p>
+      </details>
+      <details>
+        <summary>Is my data kept apart from other businesses?</summary>
+        <p>Yes. Each business's data is kept separate from every other business, and the keys and tokens for tools you connect are encrypted before they are stored.</p>
+      </details>
+      <details>
+        <summary>Who is it for?</summary>
+        <p>Owners and managers of small and mid-sized businesses in India, Southeast Asia and the UAE. You do not need to be technical.</p>
+      </details>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="early-access" aria-labelledby="cta-h">
+  <div class="wrap">
+    <div class="cta">
+      <svg class="cta__mark" viewBox="0 0 28 28" aria-hidden="true">
+        <rect x="2" y="10" width="16" height="16" rx="4" fill="#1B2F63"/>
+        <rect x="6" y="6" width="16" height="16" rx="4" fill="#23409A"/>
+        <rect x="10" y="2" width="16" height="16" rx="4" fill="#1F4BE0"/>
+      </svg>
+      <h2 id="cta-h">Request early access</h2>
+      <p>Tell us two things about your business and we will pick it up with you on WhatsApp.</p>
+      <form class="req" id="reqForm" novalidate>
+        <fieldset>
+          <legend>Your business</legend>
+          <div class="req__opts">
+            <label><input type="radio" name="biz" id="biz-clinic" value="Clinic or healthcare"><span>Clinic</span></label>
+            <label><input type="radio" name="biz" id="biz-estate" value="Real estate"><span>Real estate</span></label>
+            <label><input type="radio" name="biz" id="biz-stay" value="Hospitality"><span>Hospitality</span></label>
+            <label><input type="radio" name="biz" id="biz-shop" value="Retail or e-commerce"><span>Retail</span></label>
+            <label><input type="radio" name="biz" id="biz-b2b" value="Professional or B2B services"><span>Services</span></label>
+            <label><input type="radio" name="biz" id="biz-edu" value="Education or coaching"><span>Education</span></label>
+            <label><input type="radio" name="biz" id="biz-other" value="Something else"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Channels you want it on</legend>
+          <div class="req__opts">
+            <label><input type="checkbox" name="ch" id="ch-wa" value="WhatsApp" checked><span>WhatsApp</span></label>
+            <label><input type="checkbox" name="ch" id="ch-web" value="Website chat"><span>Website chat</span></label>
+            <label><input type="checkbox" name="ch" id="ch-tg" value="Telegram"><span>Telegram</span></label>
+          </div>
+        </fieldset>
+        <div class="req__preview">
+          <span>Your message</span>
+          <p id="reqPreview" aria-live="polite"></p>
+        </div>
+        <div class="req__actions">
+          <a class="btn btn--primary" href="#early-access" id="ctaMain">Send on WhatsApp</a>
+          <button class="btn btn--line" type="button" id="copyMsg">Copy message</button>
+          <span class="req__state" id="copyState" role="status"></span>
+        </div>
+      </form>
+      <p class="setup" id="setupNote" hidden>Setup note, visible only until a number is added: put your WhatsApp Business number in <code>WHATSAPP_NUMBER</code> at the bottom of this file and every button will open a WhatsApp chat.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="#top" aria-label="Canvas Layer home">
+        <svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="2" y="10" width="16" height="16" rx="4" fill="#C9D6FB"/>
+          <rect x="6" y="6" width="16" height="16" rx="4" fill="#7E9AF2"/>
+          <rect x="10" y="2" width="16" height="16" rx="4" fill="#1F4BE0"/>
+        </svg>
+        Canvas Layer
+      </a>
+      <nav aria-label="Footer">
+        <a href="#product">What it does</a>
+        <a href="#setup">Going live</a>
+        <a href="#channels">Channels</a>
+        <a href="#industries">Industries</a>
+        <a href="#rules">Our rules</a>
+        <a href="#coming-soon">Coming soon</a>
+        <a href="#faq">Questions</a>
+      </nav>
+    </div>
+    <div class="foot__legal">
+      <p>Canvas Layer is pre-release. Features marked Coming soon are not available yet. Feature status reflects our November 2026 review.</p>
+      <p>WhatsApp and Telegram are trademarks of their respective owners.</p>
+      <p class="foot__meta"><span>© 2026 Canvas Layer</span><a id="privacyLink" hidden>Privacy policy</a><a id="termsLink" hidden>Terms</a><a id="emailLink" hidden></a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="widget" id="widget">
+  <section class="widget__panel" id="widgetPanel" aria-label="Chat widget demo" hidden>
+    <header class="widget__head">
+      <span class="avatar" aria-hidden="true">D</span>
+      <div><strong>Dax</strong><span>Widget demo with fixed answers</span></div>
+      <button class="widget__close" type="button" id="widgetClose" aria-label="Close the chat widget demo">&times;</button>
+    </header>
+    <ol class="widget__log" id="widgetLog" aria-live="polite"></ol>
+    <div class="widget__chips" id="widgetChips"></div>
+    <p class="widget__note">This is how the website chat bubble looks. The answers here are fixed and taken from this page.</p>
+  </section>
+  <button class="widget__fab" type="button" id="widgetFab" aria-controls="widgetPanel" aria-expanded="false" aria-label="Open the chat widget demo">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12Z"/></svg>
+  </button>
+</div>

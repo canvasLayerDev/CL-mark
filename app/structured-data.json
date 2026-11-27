@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Canvas Layer",
+      "description": "Canvas Layer puts an AI assistant on your WhatsApp and website chat. It answers from facts you approved, qualifies leads and proposes bookings. A person confirms every action."
+    },
+    {
+      "@type": "WebSite",
+      "name": "Canvas Layer",
+      "description": "Canvas Layer puts an AI assistant on your WhatsApp and website chat. It answers from facts you approved, qualifies leads and proposes bookings. A person confirms every action.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Canvas Layer available now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Canvas Layer is pre-release. We are taking early-access requests first. Message us on WhatsApp and we will tell you what works today and what is still coming."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a developer to set it up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You share your website and documents, approve the facts, and connect your channels. There is no code to write and no flowchart to draw."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when the assistant does not know an answer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It says so or passes the chat to your team. It answers only from knowledge you have approved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it book an appointment by itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and that is by design. It proposes the booking and a person confirms it. If a detail changes after approval, it asks again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which channels does it work on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WhatsApp, through the official WhatsApp Business Platform, and a chat widget on your website. Telegram is also supported. Customers can send voice notes, which are answered in text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does it understand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English, Hindi and Hinglish, for typed messages and for voice notes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is it priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plans include conversation credits, and your dashboard shows your usage. We share plan details when you request early access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data kept apart from other businesses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each business's data is kept separate from every other business, and the keys and tokens for tools you connect are encrypted before they are stored."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is it for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Owners and managers of small and mid-sized businesses in India, Southeast Asia and the UAE. You do not need to be technical."
+          }
+        }
+      ]
+    }
+  ]
+}
